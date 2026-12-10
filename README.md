@@ -427,7 +427,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nette-sso&type=Date)](https://www.star-history.com/#nks-hub/nette-sso&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nette-sso&type=Date)](https://www.star-history.com/?repos=nks-hub%2Fnette-sso&type=date)
 
 ---
 
