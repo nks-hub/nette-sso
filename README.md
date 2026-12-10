@@ -421,6 +421,8 @@ Contributions are welcome! For major changes, please open an issue first.
 - 📧 **Email:** dev@nks-hub.cz
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nette-sso/issues)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nette-sso?style=social)](https://github.com/nks-hub/nette-sso/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
